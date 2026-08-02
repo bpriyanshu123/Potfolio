@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Priyanshu Borkar | Portfolio</title>
+
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+        <style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:#fff;
+}
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(15,23,42,.95);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-size:17px;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+section{
+padding:90px 10%;
+}
+
+.home{
+display:flex;
+justify-content:space-between;
+align-items:center;
+min-height:100vh;
+}
+
+.content{
+max-width:600px;
+}
+
+.content h3{
+font-size:25px;
+}
+
+.content h1{
+font-size:60px;
+color:#38bdf8;
+margin:10px 0;
+}
+
+.content h2{
+font-size:30px;
+margin-bottom:20px;
+}
+
+.content p{
+font-size:18px;
+line-height:30px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#38bdf8;
+color:#000;
+text-decoration:none;
+font-weight:bold;
+border-radius:40px;
+transition:.3s;
+}
+
+.btn:hover{
+background:white;
+transform:scale(1.05);
+}
+
+.image img{
+width:350px;
+height:350px;
+border-radius:50%;
+border:8px solid #38bdf8;
+object-fit:cover;
+box-shadow:0 0 40px cyan;
+}
+
+.title{
+text-align:center;
+font-size:42px;
+margin-bottom:40px;
+color:#38bdf8;
+}
+
+.box,.card,.contact{
+background:#1e293b;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+.skills{
+max-width:700px;
+margin:auto;
+}
+
+.skill{
+margin-bottom:25px;
+}
+
+.skill span{
+font-weight:bold;
+}
+
+.bar{
+height:12px;
+background:#555;
+border-radius:20px;
+margin-top:8px;
+overflow:hidden;
+}
+
+.bar div{
+height:100%;
+background:#38bdf8;
+border-radius:20px;
+}
+
+.python{width:85%;}
+.java{width:80%;}
+.c{width:80%;}
+.htmlcss{width:90%;}
+.sql{width:75%;}
+.git{width:70%;}
+
+.project-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.project{
+width:340px;
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+transition:.3s;
+box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+.project:hover{
+transform:translateY(-10px);
+}
+
+.project h3{
+color:#38bdf8;
+margin-bottom:15px;
+}
+
+.strengths{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.strengths div{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+text-align:center;
+font-weight:bold;
+}
+
+.contact p{
+margin:15px 0;
+font-size:18px;
+}
+
+.contact i{
+color:#38bdf8;
+margin-right:10px;
+}
+
+footer{
+background:#020617;
+padding:20px;
+text-align:center;
+margin-top:50px;
+}
+
+@media(max-width:900px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+}
+
+.home{
+flex-direction:column-reverse;
+text-align:center;
+padding-top:140px;
+}
+
+.image img{
+width:250px;
+height:250px;
+margin-bottom:30px;
+}
+
+.content h1{
+font-size:42px;
+}
+
+.project-container{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+</style>
+
+    </head>
+
+    <body>
+
+        <nav>
+
+            <div class="logo">Priyanshu.</div>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+        <section class="home" id="home">
+
+            <div class="content">
+
+                <h3>Hello, I'm</h3>
+
+                <h1>Priyanshu Borkar</h1>
+
+                <h2>AI & Machine Learning Student</h2>
+
+                <p>
+                    Motivated and detail-oriented Bachelor of Technology student
+                    specializing in Artificial Intelligence & Machine Learning.
+                    Passionate about Programming, Problem Solving, and Web
+                    Development with a strong desire to build innovative
+                    software solutions.
+                </p>
+
+                <a href="#contact" class="btn">Contact Me</a>
+
+            </div>
+
+            <div class="image">
+
+                <img src="WhatsApp Image 2026-08-02 at 3.29.13 PM.jpeg"
+                    alt="Profile">
+
+            </div>
+
+        </section>
+
+        <section id="about">
+
+            <h2 class="title">About Me</h2>
+
+            <div class="box">
+
+                <p>
+
+                    I am pursuing B.Tech in Artificial Intelligence and Machine
+                    Learning at
+                    SB Jain Institute of Technology, Management & Research
+                    (Expected Graduation: 2027).
+
+                    I have knowledge of Python, Java, C, HTML, CSS, SQL, Git and
+                    basic Data Structures. I enjoy learning new technologies and
+                    solving real-world programming problems.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <section id="education">
+
+            <h2 class="title">Education</h2>
+
+            <div class="card">
+
+                <h3>B.Tech - Artificial Intelligence & Machine Learning</h3>
+
+                <p>SB Jain Institute of Technology, Management & Research</p>
+
+                <p><b>Expected Graduation:</b> 2027</p>
+
+            </div>
+
+        </section>
+
+        <section id="skills">
+
+            <h2 class="title">Technical Skills</h2>
+
+            <div class="skills">
+
+                <div class="skill">
+
+                    <span>Python</span>
+
+                    <div class="bar"><div class="python"></div></div>
+
+                </div>
+
+                <div class="skill">
+
+                    <span>Java</span>
+
+                    <div class="bar"><div class="java"></div></div>
+
+                </div>
+
+                <div class="skill">
+
+                    <span>C Programming</span>
+
+                    <div class="bar"><div class="c"></div></div>
+
+                </div>
+
+                <div class="skill">
+
+                    <span>HTML & CSS</span>
+
+                    <div class="bar"><div class="htmlcss"></div></div>
+
+                </div>
+
+                <div class="skill">
+
+                    <span>SQL</span>
+
+                    <div class="bar"><div class="sql"></div></div>
+
+                </div>
+
+                <div class="skill">
+
+                    <span>Git</span>
+
+                    <div class="bar"><div class="git"></div></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="projects">
+
+            <h2 class="title">Projects</h2>
+
+            <div class="project-container">
+
+                <div class="project">
+
+                    <h3>Basic Web Application</h3>
+
+                    <p>
+                        Developed a responsive website using HTML and CSS with
+                        an attractive user interface.
+                    </p>
+
+                </div>
+
+                <div class="project">
+
+                    <h3>Python Mini Project</h3>
+
+                    <p>
+                        Created a Python-based application implementing
+                        programming fundamentals and logical problem-solving.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2 class="title">Strengths</h2>
+
+            <div class="strengths">
+
+                <div>✔ Quick Learner</div>
+
+                <div>✔ Problem Solver</div>
+
+                <div>✔ Team Player</div>
+
+                <div>✔ Adaptable</div>
+
+                <div>✔ Positive Attitude</div>
+
+                <div>✔ Eager to Learn</div>
+
+            </div>
+
+        </section>
+
+        <section id="contact">
+
+            <h2 class="title">Contact</h2>
+
+            <div class="contact">
+
+                <p><i class="fas fa-envelope"></i>
+                    priyanshuborkar123@gmail.com</p>
+
+                <p><i class="fas fa-phone"></i> +91 7378779235</p>
+
+                <p><i class="fas fa-location-dot"></i> Nagpur, Maharashtra,
+                    India</p>
+
+            </div>
+
+        </section>
+
+        <footer>
+
+            <p>© 2026 Priyanshu Borkar | All Rights Reserved</p>
+
+        </footer>
+
+    </body>
+</html>
